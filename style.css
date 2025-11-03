@@ -1,0 +1,132 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.txt{
+     margin: 126px auto;
+    width: 879px;
+    height: 127px;
+    background-color: #000000;
+    color: white;
+    text-shadow: 7px 12px 14px  white;
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+h1{
+font-family: Inter;
+font-weight: 700;
+font-style: Bold;
+font-size: 48px;
+line-height: 100%;
+letter-spacing: 0%;
+
+
+}
+
+.container{
+    display: flex;
+    justify-content: space-around;
+    position: relative;
+}
+
+
+.sms{
+    width: 104px;
+    height: 104px;
+    border-radius: 100%;
+    background-color: #FF0000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: -25px;
+    left: 370px;
+    color: white;
+    font-weight: 700;
+    font-size: 48px;
+}
+.sms2{
+    width: 141px;
+    height: 72px;
+    border-radius: 50px;
+    background-color: #FF0000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: -20px;
+    left: 880px;
+    color: white;
+    font-weight: 700;
+    font-size: 48px;
+}
+
+.sms3{
+    width: 104px;
+    height: 104px;
+    border-radius: 100%;
+    background-color: #FF0000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: -20px;
+    right: 100px;
+    color: white;
+    font-weight: 700;
+    font-size: 48px;
+}
+
+.text{
+    display: flex;
+    justify-content: space-around;
+    
+}
+
+.h1{
+    width: 292px;
+    height: 56px;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 48px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    font-family: Inter; 
+}
+
+
+.h2{
+    width: 292px;
+    height: 56px;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 48px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    font-family: Inter; 
+}
+
+
+
+.h2{
+    width: 292px;
+    height: 56px;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 48px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    font-family: Inter; 
+}
+img{
+width: 300px;
+height: 300px;
+}
